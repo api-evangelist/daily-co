@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Daily provides WebRTC video and audio infrastructure for developers — REST APIs for rooms, recordings, transcripts, meetings, dial-out and Daily Bots / Pipecat Cloud (voice AI agents), plus client SDKs for Web, iOS, Android, React Native and Flutter.
+Daily offers a comprehensive WebRTC platform that enables developers to embed real‑time video, audio, and AI‑powered voice interactions into their applications. Through a suite of REST APIs and client SDKs for Web, iOS, Android, React Native, and Flutter, Daily supports creating and managing rooms, recordings, transcripts, live streaming, dial‑out/in, and Daily Bots powered by Pipecat Cloud. The service emphasizes scalability, security, and easy integration for developers building communication‑rich experiences.
 
 **Areas:** Daily · Real-Time · WebRTC · Video · Audio · SDK · Voice AI · Recording · Transcription · Voice
 
@@ -76,41 +76,67 @@ Everything profiled for Daily is published on APIs.io rather than in this reposi
 
 - [Daily REST API](https://apis.io/apis/daily-co/rest-api/) — REST API for managing Daily domains, rooms, meeting tokens, recordings, transcripts, meetings, participants, presence, batch operations, dial-in/dial-out…
 - [Pipecat Cloud (Daily Bots) API](https://apis.io/apis/daily-co/pipecat-cloud/) — REST API and SDKs for deploying and managing voice AI agents built with the open-source Pipecat framework on Daily's infrastructure.
-- [Daily CallTransfer API](https://apis.io/apis/daily-co/daily-co-calltransfer-api/) — The CallTransfer API from Daily — 2 operation(s) for calltransfer.
-- [Daily DialOut API](https://apis.io/apis/daily-co/daily-co-dialout-api/) — The DialOut API from Daily — 3 operation(s) for dialout.
 - [Daily Domain API](https://apis.io/apis/daily-co/daily-co-domain-api/) — The Domain API from Daily — 1 operation(s) for domain.
 - [Daily Meetings API](https://apis.io/apis/daily-co/daily-co-meetings-api/) — The Meetings API from Daily — 3 operation(s) for meetings.
 - [Daily Presence API](https://apis.io/apis/daily-co/daily-co-presence-api/) — The Presence API from Daily — 1 operation(s) for presence.
 - [Daily Recordings API](https://apis.io/apis/daily-co/daily-co-recordings-api/) — The Recordings API from Daily — 6 operation(s) for recordings.
 - [Daily Rooms API](https://apis.io/apis/daily-co/daily-co-rooms-api/) — The Rooms API from Daily — 9 operation(s) for rooms.
-- [Daily Transcription API](https://apis.io/apis/daily-co/daily-co-transcription-api/) — The Transcription API from Daily — 6 operation(s) for transcription.
 - [Daily Webhooks API](https://apis.io/apis/daily-co/daily-co-webhooks-api/) — The Webhooks API from Daily — 2 operation(s) for webhooks.
-- [Daily Dial In API](https://apis.io/apis/daily-co/daily-co-dial-in-api/) — The Dial In API from Daily — 1 operation(s) for dial in.
-- [Daily Live Streaming API](https://apis.io/apis/daily-co/daily-co-live-streaming-api/) — The Live Streaming API from Daily — 3 operation(s) for live streaming.
 - [Daily Meeting Tokens API](https://apis.io/apis/daily-co/daily-co-meeting-tokens-api/) — The Meeting Tokens API from Daily — 2 operation(s) for meeting tokens.
 - [Daily Phone Numbers API](https://apis.io/apis/daily-co/daily-co-phone-numbers-api/) — The Phone Numbers API from Daily — 4 operation(s) for phone numbers.
+- [Daily Batch/rooms API](https://apis.io/apis/daily-co/daily-co-batch-rooms-api/) — The batch/rooms API from Daily — 1 operation(s) for batch/rooms.
+- [Daily Domain Dialin Config API](https://apis.io/apis/daily-co/daily-co-domain-dialin-config-api/) — The domain-dialin-config API from Daily — 2 operation(s) for domain-dialin-config.
+- [Daily Logs API](https://apis.io/apis/daily-co/daily-co-logs-api/) — The logs API from Daily — 2 operation(s) for logs.
+- [Daily Transcript API](https://apis.io/apis/daily-co/daily-co-transcript-api/) — The transcript API from Daily — 3 operation(s) for transcript.
+- [Daily Dial In API](https://apis.io/apis/daily-co/daily-co-dial-in-api/) — The Dial In API from Daily, for dial in.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Daily Co Webhooks](https://apis.io/asyncapis/daily-co/daily-co-webhooks/)
 - [Review](https://apis.io/asyncapis/daily-co/review/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/daily-co/](https://apis.io/graphqls/daily-co/daily-co-graphql/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Daily Co Agentic Access](https://apis.io/agentic-access/daily-co/daily-co-agentic-access/)
+- [Daily Agentic Access](https://apis.io/agentic-access/daily-co/daily-co-agentic-access/)
+
+#### JSON Schema (20)
+
+The data models the API reads and writes.
+
+- [DailyLiveStreamingOptions](https://apis.io/schemas/daily-co/daily-co-daily-live-streaming-options/)
+- [DailyStreamingOptions](https://apis.io/schemas/daily-co/daily-co-daily-streaming-options/)
+- [dialout-properties](https://apis.io/schemas/daily-co/daily-co-dialout-properties/)
+- [domain](https://apis.io/schemas/daily-co/daily-co-domain/)
+- [domain_dialin_config_create_req](https://apis.io/schemas/daily-co/daily-co-domain-dialin-config-create-req/)
+- [domain_dialin_config_info_res](https://apis.io/schemas/daily-co/daily-co-domain-dialin-config-info-res/)
+- [domain_dialin_config_update_req](https://apis.io/schemas/daily-co/daily-co-domain-dialin-config-update-req/)
+- [meeting_participants-get-res](https://apis.io/schemas/daily-co/daily-co-meeting-participants-get-res/)
+- [meetings_meeting-get-res](https://apis.io/schemas/daily-co/daily-co-meetings-meeting-get-res/)
+- [post_webhook](https://apis.io/schemas/daily-co/daily-co-post-webhook/)
+- [properties](https://apis.io/schemas/daily-co/daily-co-properties/)
+- [DailyStreamingOptions](https://apis.io/schemas/daily-co/daily-co-recording-streaming-options/)
+- [recordings_bucket](https://apis.io/schemas/daily-co/daily-co-recordings-bucket/)
+- [room-properties](https://apis.io/schemas/daily-co/daily-co-room-properties/)
+- [rooms-room_name-get-res](https://apis.io/schemas/daily-co/daily-co-rooms-room-name-get-res/)
+- [signed_recording_link](https://apis.io/schemas/daily-co/daily-co-signed-recording-link/)
+- [signed_transcript_link](https://apis.io/schemas/daily-co/daily-co-signed-transcript-link/)
+- [transcription_bucket](https://apis.io/schemas/daily-co/daily-co-transcription-bucket/)
+- [update_webhook](https://apis.io/schemas/daily-co/daily-co-update-webhook/)
+- [webhook](https://apis.io/schemas/daily-co/daily-co-webhook/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Daily Co Context](https://apis.io/jsonld/daily-co/daily-co-context/)
 
 #### Collections (14)
 
@@ -131,31 +157,55 @@ Postman and Open Collection request collections.
 - [Daily REST CallTransfer Transcription API](https://apis.io/collections/daily-co/open-daily-co-transcription-api/)
 - [Daily REST CallTransfer Webhooks API](https://apis.io/collections/daily-co/open-daily-co-webhooks-api/)
 
+#### Overlays (13)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Daily Batch Rooms Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-batch-rooms-api-phrasing-overlay/)
+- [Daily Dial In Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-dial-in-api-phrasing-overlay/)
+- [Daily Domain Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-domain-api-phrasing-overlay/)
+- [Daily Domain Dialin Config Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-domain-dialin-config-api-phrasing-overlay/)
+- [Daily Logs Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-logs-api-phrasing-overlay/)
+- [Daily Meeting Tokens Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-meeting-tokens-api-phrasing-overlay/)
+- [Daily Meetings Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-meetings-api-phrasing-overlay/)
+- [Daily Phone Numbers Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-phone-numbers-api-phrasing-overlay/)
+- [Daily Presence Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-presence-api-phrasing-overlay/)
+- [Daily Recordings Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-recordings-api-phrasing-overlay/)
+- [Daily Rooms Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-rooms-api-phrasing-overlay/)
+- [Daily Transcript Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-transcript-api-phrasing-overlay/)
+- [Daily Webhooks Api Phrasing Overlay](https://apis.io/overlays/daily-co/daily-co-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Daily API Rules](https://apis.io/rules/daily-co/daily-co-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Daily Co Authentication](https://apis.io/security/daily-co/daily-co-authentication/)
-- [Daily Co Domain Security](https://apis.io/security/daily-co/daily-co-domain-security/)
-- [Daily Co Trust Center](https://apis.io/security/daily-co/daily-co-trust-center/)
+- [Daily Authentication](https://apis.io/security/daily-co/daily-co-authentication/)
+- [Daily Domain Security](https://apis.io/security/daily-co/daily-co-domain-security/)
+- [Daily Trust Center](https://apis.io/security/daily-co/daily-co-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Daily Co Plans Pricing](https://apis.io/plans/daily-co/daily-co-plans-pricing/)
+- [Daily Plans Pricing](https://apis.io/plans/daily-co/daily-co-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Daily Co Rate Limits](https://apis.io/rate-limits/daily-co/daily-co-rate-limits/)
+- [Daily Rate Limits](https://apis.io/rate-limits/daily-co/daily-co-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Daily Co Finops](https://apis.io/finops/daily-co/daily-co-finops/)
+- [Daily Finops](https://apis.io/finops/daily-co/daily-co-finops/)
 
 ## Where to find this API
 
@@ -163,24 +213,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.daily.co/)
 - [Documentation](https://docs.daily.co/)
+- [Getting started](https://docs.daily.co/docs/daily-js/quickstart)
+- [API reference](https://docs.daily.co/llms.txt)
 - [Pricing](https://www.daily.co/pricing/)
+- [Sign up](https://dashboard.daily.co/u/signup)
+- [Support](https://www.daily.co/company/contact/support/)
 - [Blog](https://www.daily.co/blog/)
+- [Compliance](https://www.daily.co/products/security-at-daily/)
+- [Terms of service](https://www.daily.co/legal/terms-of-service)
+- [Privacy policy](https://www.daily.co/legal/privacy)
 - [Status](https://status.daily.co/)
 
 ## API Evangelist rating
 
-**Kin Score 47.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 62.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 63.2 |
+| Contract quality | 65.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 39.5 |
+| Access clarity | 36.2 |
 
-**Agent readiness 24.4** — agent-aware
+**Agent readiness 29.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -190,10 +247,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -205,6 +262,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — AI & Biometrics
 
