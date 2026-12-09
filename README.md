@@ -72,9 +72,8 @@ Daily offers a comprehensive WebRTC platform that enables developers to embed re
 
 Everything profiled for Daily is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/daily-co/](https://apis.io/providers/daily-co/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (14)
 
-- [Daily REST API](https://apis.io/apis/daily-co/rest-api/) — REST API for managing Daily domains, rooms, meeting tokens, recordings, transcripts, meetings, participants, presence, batch operations, dial-in/dial-out…
 - [Pipecat Cloud (Daily Bots) API](https://apis.io/apis/daily-co/pipecat-cloud/) — REST API and SDKs for deploying and managing voice AI agents built with the open-source Pipecat framework on Daily's infrastructure.
 - [Daily Domain API](https://apis.io/apis/daily-co/daily-co-domain-api/) — The Domain API from Daily — 1 operation(s) for domain.
 - [Daily Meetings API](https://apis.io/apis/daily-co/daily-co-meetings-api/) — The Meetings API from Daily — 3 operation(s) for meetings.
@@ -88,7 +87,7 @@ Everything profiled for Daily is published on APIs.io rather than in this reposi
 - [Daily Domain Dialin Config API](https://apis.io/apis/daily-co/daily-co-domain-dialin-config-api/) — The domain-dialin-config API from Daily — 2 operation(s) for domain-dialin-config.
 - [Daily Logs API](https://apis.io/apis/daily-co/daily-co-logs-api/) — The logs API from Daily — 2 operation(s) for logs.
 - [Daily Transcript API](https://apis.io/apis/daily-co/daily-co-transcript-api/) — The transcript API from Daily — 3 operation(s) for transcript.
-- [Daily Dial In API](https://apis.io/apis/daily-co/daily-co-dial-in-api/) — The Dial In API from Daily, for dial in.
+- [Daily Dial In API](https://apis.io/apis/daily-co/daily-co-dial-in-api/) — The Dial In API from Daily — 6 operation(s) for dial in.
 
 ### Published properties
 
